@@ -14,4 +14,6 @@ Hier vindt je hoe het proces is verlopen ⬇️
 
 [6. Code-design review & Feedback ✅](https://github.com/jtoufik/connecting-people-realtime-web-app-oba/wiki/6.-Code-design-review&-Feedback)
 
+[7. Daily Log 📝](https://github.com/jtoufik/connecting-people-realtime-web-app-oba/wiki/7.-Daily-Log)
+
 

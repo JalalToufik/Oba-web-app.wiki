@@ -8,3 +8,4 @@ Hier vindt je hoe het proces is verlopen ⬇️
 
 [3. Bouwen 🛠](https://github.com/jtoufik/connecting-people-realtime-web-app-oba/wiki/3.-Bouwen)
 
+[4. Integreren 📌](https://github.com/jtoufik/connecting-people-realtime-web-app-oba/wiki/4.-Integreren)
